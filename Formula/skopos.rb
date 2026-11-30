@@ -1,25 +1,25 @@
 class Skopos < Formula
   desc "Command line tool for OpenSkopos documents: check, fmt, convert, import, ids, export, diff, history, trace, merge, compact, search and render"
   homepage "https://openskopos.org"
-  version "0.3.0"
+  version "0.3.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.0/skopos-aarch64-apple-darwin.tar.xz"
-      sha256 "5b022bb788ef6e2082f4bf878cf135193a2cdf360f71d041b838371b8e4af360"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.1/skopos-aarch64-apple-darwin.tar.xz"
+      sha256 "d84eb74e4b3b0b1a60c3ae85e51050187a1ae7f311768e633fecf80060e9058f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.0/skopos-x86_64-apple-darwin.tar.xz"
-      sha256 "8ce914be9e698f46f4f462a7a164e63c90841810fc9e917b7aabedb608194de3"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.1/skopos-x86_64-apple-darwin.tar.xz"
+      sha256 "f9723a756496e9000086573f5c9f35cb3a4261743e1eee0e406f64f4ec92a596"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.0/skopos-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a58ed3fdc129c330efff7add014750e8350250471368e788f344fdf31e3971a2"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.1/skopos-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5dac5236ae84f95578290926a344ac7a5ded008b8d837c64f784a957425075c6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.0/skopos-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0d2e4773d90b858021f7be729845280360412baeaccd509b1ca17ab19cabaaa8"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.1/skopos-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6fada161f8368fd892aabe44eebfed079d7a2221a46e8adee1bd165a3ebc9410"
     end
   end
   license "Apache-2.0"
