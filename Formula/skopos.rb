@@ -1,25 +1,25 @@
 class Skopos < Formula
-  desc "Command line tool for OpenSkopos documents: check, fmt, convert, import, ids, export, diff, history, trace, merge and render"
+  desc "Command line tool for OpenSkopos documents: check, fmt, convert, import, ids, export, diff, history, trace, merge, compact, search and render"
   homepage "https://openskopos.org"
-  version "0.2.0"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.2.0/skopos-aarch64-apple-darwin.tar.xz"
-      sha256 "615a12d4f51a83f681dfcb1b6b098d956072684079e355fb391fcecf5bf7192b"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.0/skopos-aarch64-apple-darwin.tar.xz"
+      sha256 "5b022bb788ef6e2082f4bf878cf135193a2cdf360f71d041b838371b8e4af360"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.2.0/skopos-x86_64-apple-darwin.tar.xz"
-      sha256 "5f3343fa55f085aa3364a44a1a6bc1bd24b0ad9fa52ad54ec65f09281b5f6ea3"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.0/skopos-x86_64-apple-darwin.tar.xz"
+      sha256 "8ce914be9e698f46f4f462a7a164e63c90841810fc9e917b7aabedb608194de3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.2.0/skopos-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "2bf911da9e09319128bc3cfac9c2836dbafe028299f32fa81cd5efddbf005456"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.0/skopos-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "a58ed3fdc129c330efff7add014750e8350250471368e788f344fdf31e3971a2"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.2.0/skopos-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "b0b0d053afc50653f6becda0b5096df2bef6bcfc9a9a9e6b5fe7a2e5252b0a6b"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.0/skopos-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "0d2e4773d90b858021f7be729845280360412baeaccd509b1ca17ab19cabaaa8"
     end
   end
   license "Apache-2.0"
