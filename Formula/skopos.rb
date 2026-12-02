@@ -1,25 +1,25 @@
 class Skopos < Formula
-  desc "Command line tool for OpenSkopos documents: check, fmt, convert, import, ids, export, diff, history, trace, merge, compact, search and render"
+  desc "Command line tool for OpenSkopos documents: check, fmt, convert, import, ids, export, diff, history, trace, merge, conflicts, resolve, compact, search, show, list, add, edit, supersede and render"
   homepage "https://openskopos.org"
-  version "0.3.2"
+  version "0.3.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.2/skopos-aarch64-apple-darwin.tar.xz"
-      sha256 "39fc48e146bb0affe9089f5f48112353392fff1f11295bd6a5f51cd952667733"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.3/skopos-aarch64-apple-darwin.tar.xz"
+      sha256 "8c99424fe76864c1080d2ea5b530f976f4bcd473cae4f02f8c578849d25d00aa"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.2/skopos-x86_64-apple-darwin.tar.xz"
-      sha256 "2860786e3ba844528b5a8b504261841248ab62854588ba91150a5b14f09fd90a"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.3/skopos-x86_64-apple-darwin.tar.xz"
+      sha256 "25c7f797ec6d0e4516294d2d53a72b0886a74512482951026e39ccbb0faf3352"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.2/skopos-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "aeb61dd6d931b98fbece5007623085bea30cd7de979fbfb9d49163ec405dc420"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.3/skopos-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f4ba892c1b98e3a387ed3087dd952ab9f3a0e2c40fb1888b8861073d848125fd"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.2/skopos-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "20656ac28e6f64169c00f48009806ca3eea35e96850abc76393cb3b52080e7ff"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.3/skopos-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "aa6289b94c19cb4f2e6c273e6250a91dee16e3bea6e40e79eaadbdcaf4f0eef3"
     end
   end
   license "Apache-2.0"
