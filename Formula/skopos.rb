@@ -1,25 +1,25 @@
 class Skopos < Formula
   desc "Command line tool for OpenSkopos documents: check, fmt, convert, import, ids, export, diff, history, trace, merge, conflicts, resolve, compact, search, show, list, add, edit, supersede and render"
   homepage "https://openskopos.org"
-  version "0.3.3"
+  version "0.3.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.3/skopos-aarch64-apple-darwin.tar.xz"
-      sha256 "8c99424fe76864c1080d2ea5b530f976f4bcd473cae4f02f8c578849d25d00aa"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.4/skopos-aarch64-apple-darwin.tar.xz"
+      sha256 "a4b681bbae7e5b22ebff8dc1a1ba6b69f49a7e94d357fa6bcaa87942e0d4f65a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.3/skopos-x86_64-apple-darwin.tar.xz"
-      sha256 "25c7f797ec6d0e4516294d2d53a72b0886a74512482951026e39ccbb0faf3352"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.4/skopos-x86_64-apple-darwin.tar.xz"
+      sha256 "53075d756be6276b0abbc9f0af9c9ce2fd40926fb8d41dfd7ac1367ad22534e3"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.3/skopos-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f4ba892c1b98e3a387ed3087dd952ab9f3a0e2c40fb1888b8861073d848125fd"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.4/skopos-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "c3b4dbec8ee0e224f6294bb14d42031f33d04bde03a1860e3f458a59bbbcef5e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/openskopos/openskopos/releases/download/v0.3.3/skopos-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "aa6289b94c19cb4f2e6c273e6250a91dee16e3bea6e40e79eaadbdcaf4f0eef3"
+      url "https://github.com/openskopos/openskopos/releases/download/v0.3.4/skopos-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "674727311dd5d9c4be8573e07fcee8cf07c120015aba9c061a62a0fa6829c47d"
     end
   end
   license "Apache-2.0"
